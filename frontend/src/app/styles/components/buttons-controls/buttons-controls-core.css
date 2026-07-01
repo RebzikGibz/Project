@@ -1,0 +1,6 @@
+/* Buttons and controls core manifest. Keep imports ordered; do not add raw rules here. */
+@import "./core/buttons-controls-buttons.css";
+@import "./core/buttons-controls-cards.css";
+@import "./core/buttons-controls-links-toggles.css";
+@import "./core/buttons-controls-companion-presence.css";
+@import "./core/buttons-controls-companion-avatar.css";

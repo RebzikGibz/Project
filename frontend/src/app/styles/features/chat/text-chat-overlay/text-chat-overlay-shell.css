@@ -1,0 +1,7 @@
+/* Text chat overlay shell manifest. Keep imports ordered; do not add raw rules here. */
+@import "./shell/text-chat-overlay-stage.css";
+@import "./shell/text-chat-overlay-thread.css";
+@import "./shell/text-chat-overlay-composer.css";
+@import "./shell/text-chat-overlay-keyframes.css";
+@import "./shell/text-chat-overlay-navigation.css";
+@import "./shell/text-chat-overlay-first-run.css";

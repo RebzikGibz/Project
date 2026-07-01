@@ -1,0 +1,170 @@
+.app-accounts-page {
+  overflow-x: hidden;
+}
+
+.app-accounts-page .app-page__inner {
+  display: grid;
+  gap: 22px;
+  max-width: 100%;
+  padding-top: max(20px, env(safe-area-inset-top));
+  padding-bottom: max(154px, calc(env(safe-area-inset-bottom) + 132px));
+  overflow-x: hidden;
+}
+
+.app-accounts-page .app-card {
+  overflow: hidden;
+}
+
+.app-accounts-hero--compact {
+  display: grid;
+  gap: 16px;
+  border-color: rgba(129, 239, 208, 0.14);
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 92% 0%, rgba(129, 239, 208, 0.16), transparent 34%),
+    radial-gradient(circle at 0% 100%, rgba(103, 232, 249, 0.08), transparent 32%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.065), rgba(255, 255, 255, 0.034));
+  padding: 18px;
+}
+
+.app-accounts-hero--compact .app-hero-title {
+  max-width: 12ch;
+  font-size: clamp(28px, 7.8vw, 44px);
+  letter-spacing: -0.062em;
+  line-height: 0.98;
+}
+
+.app-accounts-hero--compact .app-hero-caption {
+  max-width: 32ch;
+  margin-top: 8px;
+  font-size: 12.5px;
+  line-height: 1.42;
+}
+
+.app-accounts-hero__top,
+.app-accounts-group__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+}
+
+.app-accounts-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.app-accounts-stats > div {
+  min-width: 0;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.045);
+  padding: 11px 10px;
+}
+
+.app-accounts-stats span,
+.app-accounts-stats small {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-accounts-stats span {
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 13.5px;
+  font-weight: 850;
+  line-height: 1.14;
+}
+
+.app-accounts-stats small {
+  margin-top: 4px;
+  color: rgba(255, 255, 255, 0.46);
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.app-accounts-groups {
+  display: grid;
+  gap: 18px;
+}
+
+.app-accounts-group {
+  display: grid;
+  gap: 13px;
+  border-radius: 28px;
+  padding: 16px;
+}
+
+.app-accounts-group__meta {
+  margin-top: 5px;
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.32;
+}
+
+.app-accounts-group__list {
+  display: grid;
+  gap: 10px;
+}
+
+.app-accounts-loading,
+.app-accounts-empty {
+  padding: 18px;
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 14px;
+}
+
+.app-accounts-empty {
+  display: grid;
+  gap: 12px;
+  border-radius: 28px;
+  text-align: left;
+}
+
+.app-accounts-empty h2 {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.96);
+  font-size: 23px;
+  font-weight: 850;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.app-accounts-empty p {
+  max-width: 32ch;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.56);
+  font-size: 13.5px;
+  line-height: 1.42;
+}
+
+.app-accounts-empty .app-primary-button {
+  width: fit-content;
+  margin-top: 4px;
+}
+
+@media (max-width: 390px) {
+  .app-accounts-page .app-page__inner {
+    gap: 18px;
+  }
+
+  .app-accounts-hero--compact,
+  .app-accounts-group {
+    border-radius: 24px;
+    padding: 15px;
+  }
+
+  .app-accounts-stats {
+    gap: 7px;
+  }
+
+  .app-accounts-stats > div {
+    padding: 9px 8px;
+  }
+}

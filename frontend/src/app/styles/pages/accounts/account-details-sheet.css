@@ -1,0 +1,364 @@
+/* Account detail and edit sheets. Imported after shared density styles so these page rules win. */
+.app-account-details-sheet__panel,
+.app-account-edit-sheet {
+  width: min(100%, 620px);
+  max-height: min(90dvh, 820px);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 28px 28px 0 0;
+  background:
+    radial-gradient(circle at 92% 0%, rgba(129, 239, 208, 0.13), transparent 32%),
+    radial-gradient(circle at 0% 100%, rgba(103, 232, 249, 0.08), transparent 34%),
+    linear-gradient(180deg, #101720, #070b11 78%);
+  color: #fff;
+  box-shadow: 0 -24px 70px rgba(0, 0, 0, 0.42);
+}
+
+.app-account-details-sheet__content,
+.app-account-edit-sheet__body {
+  display: grid;
+  gap: 12px;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 0 14px max(22px, env(safe-area-inset-bottom));
+}
+
+.app-account-details-sheet__head,
+.app-account-edit-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+}
+
+.app-account-details-sheet__head h2,
+.app-account-edit-head h2 {
+  min-width: 0;
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+  color: rgba(255, 255, 255, 0.96);
+  font-size: clamp(24px, 6.8vw, 34px);
+  font-weight: 900;
+  letter-spacing: -0.055em;
+  line-height: 1.02;
+}
+
+.app-account-details-sheet__head p,
+.app-account-edit-head p {
+  margin-top: 6px;
+  color: rgba(255, 255, 255, 0.52);
+  font-size: 12.5px;
+  font-weight: 650;
+  line-height: 1.32;
+}
+
+.app-account-details-sheet__head .app-icon-button,
+.app-account-edit-head .app-icon-button {
+  width: 38px;
+  min-height: 38px;
+  border-radius: 15px;
+  font-size: 24px;
+}
+
+.app-account-details-tile span,
+.app-account-edit-field span {
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.app-account-details-badges,
+.app-account-details-locks > div:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 0;
+}
+
+.app-account-details-badges {
+  min-width: 0;
+  margin-top: -2px;
+}
+
+.app-account-details-grid,
+.app-account-details-actions,
+.app-account-edit-grid {
+  display: grid;
+  gap: 9px;
+  min-width: 0;
+}
+
+.app-account-details-grid,
+.app-account-edit-grid--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.app-account-details-actions {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.app-account-details-tile,
+.app-account-details-locks,
+.app-account-details-action,
+.app-account-details-journal,
+.app-account-edit-field,
+.app-account-edit-protection,
+.app-account-edit-toggle {
+  min-width: 0;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.app-account-details-tile,
+.app-account-edit-field {
+  padding: 12px;
+}
+
+.app-account-details-tile b {
+  display: block;
+  min-width: 0;
+  margin-top: 4px;
+  overflow: hidden;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 13.5px;
+  font-weight: 900;
+  line-height: 1.22;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-account-details-locks,
+.app-account-edit-protection {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+}
+
+.app-account-details-action,
+.app-account-details-journal,
+.app-account-edit-toggle {
+  width: 100%;
+  min-height: 58px;
+  padding: 12px;
+  color: #fff;
+  text-align: left;
+  transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease, opacity 0.16s ease;
+}
+
+.app-account-details-journal {
+  display: grid;
+  gap: 4px;
+  min-height: 62px;
+  border-color: rgba(129, 239, 208, 0.16);
+  background:
+    radial-gradient(circle at 10% 0%, rgba(129, 239, 208, 0.12), transparent 38%),
+    rgba(129, 239, 208, 0.075);
+}
+
+.app-account-details-action:active,
+.app-account-details-journal:active,
+.app-account-edit-toggle:active {
+  transform: scale(0.985);
+}
+
+.app-account-details-action:disabled,
+.app-account-edit-toggle:disabled {
+  opacity: 0.45;
+}
+
+.app-account-details-action b,
+.app-account-details-action span,
+.app-account-details-journal b,
+.app-account-details-journal span {
+  display: block;
+  min-width: 0;
+}
+
+.app-account-details-action b,
+.app-account-details-journal b {
+  overflow: visible;
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 13.5px;
+  font-weight: 850;
+  letter-spacing: -0.01em;
+  line-height: 1.18;
+  text-overflow: clip;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.app-account-details-action span,
+.app-account-details-journal span {
+  margin-top: 4px;
+  overflow: visible;
+  color: rgba(255, 255, 255, 0.50);
+  font-size: 11.2px;
+  font-weight: 650;
+  line-height: 1.28;
+  text-overflow: clip;
+  white-space: normal;
+}
+
+.app-account-details-action--accent {
+  border-color: rgba(129, 239, 208, 0.16);
+  background: rgba(129, 239, 208, 0.085);
+}
+
+.app-account-details-action--danger {
+  border-color: rgba(251, 113, 133, 0.22);
+  background: rgba(251, 113, 133, 0.10);
+  color: #fecdd3;
+}
+
+.app-account-details-action--danger b,
+.app-account-details-action--danger span {
+  color: inherit;
+}
+
+.app-account-details-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 0 9px;
+  font-size: 10.5px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.app-account-details-badge--green { border-color: rgba(129, 239, 208, 0.20); background: rgba(129, 239, 208, 0.10); color: #d1fae5; }
+.app-account-details-badge--blue { border-color: rgba(125, 211, 252, 0.20); background: rgba(125, 211, 252, 0.10); color: #e0f2fe; }
+.app-account-details-badge--yellow { border-color: rgba(253, 224, 71, 0.22); background: rgba(253, 224, 71, 0.10); color: #fef9c3; }
+.app-account-details-badge--red { border-color: rgba(251, 113, 133, 0.22); background: rgba(251, 113, 133, 0.10); color: #fecdd3; }
+
+.app-account-delete-zone {
+  display: grid;
+  gap: 9px;
+  border: 1px solid rgba(251, 113, 133, 0.13);
+  border-radius: 21px;
+  background: rgba(251, 113, 133, 0.050);
+  padding: 9px;
+}
+
+.app-account-delete-zone .app-account-details-action--danger {
+  min-height: 58px;
+  border-color: rgba(251, 113, 133, 0.24);
+  background: rgba(251, 113, 133, 0.115);
+}
+
+.app-account-delete-zone__cancel,
+.app-account-edit-save {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.055);
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 13.5px;
+  font-weight: 760;
+}
+
+.app-account-delete-zone__cancel:disabled,
+.app-account-edit-save:disabled {
+  opacity: 0.48;
+}
+
+.app-account-delete-zone__error {
+  margin: 0;
+  color: rgba(254, 205, 211, 0.92);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.app-account-edit-shell {
+  display: grid;
+  gap: 12px;
+}
+
+.app-account-edit-field input,
+.app-account-edit-field select {
+  width: 100%;
+  margin-top: 7px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.35;
+  outline: none;
+}
+
+.app-account-edit-field select option {
+  color: #111827;
+}
+
+.app-account-edit-protection__title {
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 10px;
+  font-weight: 860;
+  letter-spacing: 0.18em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.app-account-edit-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 50px;
+}
+
+.app-account-edit-toggle__label {
+  min-width: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 13px;
+  font-weight: 720;
+  line-height: 1.28;
+}
+
+.app-account-edit-toggle__track {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 25px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 3px;
+  transition: background 0.18s ease;
+}
+
+.app-account-edit-toggle__track[data-on="true"] {
+  background: rgba(129, 239, 208, 0.86);
+}
+
+.app-account-edit-toggle__thumb {
+  display: block;
+  width: 19px;
+  height: 19px;
+  border-radius: 999px;
+  background: #fff;
+  transition: transform 0.18s ease;
+}
+
+.app-account-edit-toggle__track[data-on="true"] .app-account-edit-toggle__thumb {
+  transform: translateX(19px);
+}
+
+.app-account-edit-save {
+  border-color: rgba(129, 239, 208, 0.24);
+  background: rgba(129, 239, 208, 0.88);
+  color: #04110e;
+}
+
+@media (max-width: 390px) {
+  .app-account-details-grid,
+  .app-account-details-actions,
+  .app-account-edit-grid--two {
+    grid-template-columns: 1fr;
+  }
+}

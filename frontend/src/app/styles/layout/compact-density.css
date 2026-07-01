@@ -1,0 +1,255 @@
+:root {
+  --app-card-compact-padding: 14px;
+}
+
+.app-page {
+  font-size: 15px;
+}
+
+.app-card {
+  padding: var(--app-card-compact-padding);
+}
+
+.app-card--hero {
+  border-radius: 26px;
+}
+
+.app-eyebrow {
+  font-size: 9px;
+  letter-spacing: .18em;
+}
+
+.app-home-layout,
+.profile-hub {
+  gap: 12px;
+}
+
+.app-home-balance-card {
+  padding: 15px;
+}
+
+.app-home-balance-card__top {
+  gap: 10px;
+}
+
+.app-home-balance-card__amount {
+  margin-top: 7px !important;
+  font-size: clamp(30px, 9.2vw, 52px) !important;
+  line-height: .95 !important;
+}
+
+.app-home-balance-card__top p,
+.app-home-balance-card__rate {
+  font-size: 12px !important;
+  line-height: 1.3 !important;
+}
+
+.app-home-balance-card__rate {
+  margin-top: 7px !important;
+  padding: 5px 8px !important;
+}
+
+.app-home-balance-card__nav {
+  min-width: 88px !important;
+  height: 36px !important;
+  grid-template-columns: 27px 1fr 27px !important;
+}
+
+.app-home-balance-card__nav button {
+  font-size: 20px !important;
+}
+
+.app-home-balance-card__metrics {
+  margin-top: 10px !important;
+  gap: 6px !important;
+}
+
+.app-home-metric {
+  border-radius: 16px !important;
+  padding: 8px !important;
+}
+
+.app-home-metric span {
+  font-size: 9px !important;
+}
+
+.app-home-metric b {
+  margin-top: 4px !important;
+  font-size: 13px !important;
+}
+
+.app-home-balance-card__footer {
+  margin-top: 10px !important;
+}
+
+.app-home-balance-card__footer button {
+  padding: 6px 10px !important;
+  font-size: 11px !important;
+}
+
+.fina-command-bar--compact {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: 22px;
+}
+
+.fina-command-bar--compact .fina-command-bar__copy p {
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 1.34;
+}
+
+.fina-command-bar__below {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  margin-top: -4px;
+}
+
+.fina-command-bar__text-action {
+  min-height: 34px;
+  border-radius: 999px;
+  border: 1px solid rgba(129, 239, 208, .18);
+  background: rgba(129, 239, 208, .08);
+  color: rgba(219, 255, 244, .92);
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 820;
+  white-space: nowrap;
+}
+
+.fina-command-bar__below .fina-command-bar__chips {
+  min-width: 0;
+  padding-bottom: 0;
+}
+
+.fina-command-bar__below .fina-command-bar__chips button {
+  min-height: 32px;
+  padding: 0 10px;
+  font-size: 11px;
+}
+
+@media (max-width: 520px) {
+  .telegram-app-shell {
+    font-size: 15px;
+  }
+
+  .app-page__inner {
+    gap: 12px;
+    padding-inline: 14px;
+  }
+
+  .app-card,
+  .app-card--hero,
+  .app-goal-card,
+  .app-limit-card,
+  .journal-card,
+  .profile-hub-card {
+    border-radius: 22px;
+  }
+
+  .app-card,
+  .app-card--hero {
+    padding: 16px;
+  }
+
+  .app-hero-title,
+  .app-page-title,
+  .app-goal-card__money {
+    font-size: clamp(23px, 7vw, 30px);
+    line-height: 1.08;
+  }
+
+  .app-hero-caption,
+  .app-card p,
+  .app-field span,
+  .fina-command-bar__caption,
+  .journal-filter__label {
+    font-size: 12px;
+    line-height: 1.35;
+  }
+
+  .app-primary-button,
+  .app-secondary-button,
+  .fina-command-bar__action button,
+  .journal-chip,
+  .app-filter-chip {
+    min-height: 40px;
+    padding: 10px 13px;
+    border-radius: 16px;
+    font-size: 13px;
+  }
+
+  .app-field input,
+  .app-field select,
+  .app-field textarea,
+  .text-chat-overlay__input {
+    min-height: 44px;
+    border-radius: 18px;
+    font-size: 15px;
+  }
+
+  .app-drawer__panel,
+  .app-modal-sheet,
+  .text-chat-overlay__panel {
+    border-radius: 26px 26px 0 0;
+  }
+
+  .app-drawer__body,
+  .app-modal-sheet__body {
+    padding: 14px;
+  }
+
+  .text-chat-message,
+  .text-chat-overlay__bubble {
+    font-size: 15px;
+    line-height: 1.38;
+  }
+
+  .app-goal-card__account {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 12px;
+  }
+
+  .app-goal-card__account span {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .app-goal-card__account strong {
+    flex: 0 0 auto;
+    color: rgba(167, 243, 208, 0.92);
+    font-size: 12px;
+  }
+
+  .goal-linked-account-note {
+    display: grid;
+    gap: 4px;
+    padding: 12px;
+    border: 1px solid rgba(34, 197, 94, 0.2);
+    border-radius: 18px;
+    background: rgba(16, 185, 129, 0.08);
+  }
+
+  .goal-linked-account-note strong {
+    color: rgba(236, 253, 245, 0.94);
+    font-size: 13px;
+  }
+
+  .goal-linked-account-note span {
+    color: rgba(209, 250, 229, 0.58);
+    font-size: 12px;
+    line-height: 1.35;
+  }
+}

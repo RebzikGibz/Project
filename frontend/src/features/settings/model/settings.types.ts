@@ -1,0 +1,27 @@
+export type SubscriptionPlan = 'free' | 'pro';
+
+export type AppCurrency = 'RUB' | 'USD' | 'EUR' | 'KZT' | 'UZS' | 'KGS' | 'AMD' | 'GEL' | 'AZN';
+
+export type AppLanguage = 'ru' | 'en';
+export type AppLanguageSource = 'telegram' | 'user';
+
+export type AppSettings = {
+  appLanguage: AppLanguage;
+  appLanguageSource: AppLanguageSource;
+
+  companionName: string;
+
+  finaOverlayDensity: number;
+  textInputEnabled: boolean;
+  aiInsightsEnabled: boolean;
+  subscriptionPlan: SubscriptionPlan;
+
+  mainCurrency: AppCurrency;
+  primaryAccountId: string | null;
+  incomeAccountId: string | null;
+
+  secondaryCurrencyEnabled: boolean;
+  secondaryCurrency: AppCurrency;
+  rubToUsdRate: number;
+  rubToEurRate: number;
+};

@@ -1,0 +1,2 @@
+export const SCROLL_BOTTOM_THRESHOLD_PX = 120;
+export const OVERLAY_DISMISS_DRAG_PX = 82;

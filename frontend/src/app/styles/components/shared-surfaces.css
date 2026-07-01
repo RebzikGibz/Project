@@ -1,0 +1,73 @@
+/* Shared surfaces and core interactive sizing. */
+.app-page__inner {
+  width: min(100%, 760px);
+}
+
+.app-card,
+.app-stat-card,
+.app-action-card,
+.app-account-card,
+.app-goal-card,
+.app-loan-card,
+.notification-card{
+  position: relative;
+  min-width: 0;
+}
+
+.app-primary-button,
+.app-secondary-button,
+.app-icon-button {
+  min-height: 42px;
+}
+
+.app-primary-button,
+.app-secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}
+
+.app-icon-button,
+.notification-sheet__icon-button {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+}
+
+.app-page__inner {
+  padding-bottom: max(112px, calc(env(safe-area-inset-bottom) + 92px));
+}
+
+.app-hero-title,
+.app-card--hero h1 {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.app-hero-caption,
+.app-card--hero p {
+  max-width: 58ch;
+}
+
+.notification-sheet,
+.app-modal,
+.app-drawer,
+.bottom-sheet {
+  overscroll-behavior: contain;
+}
+
+@media (max-width: 560px) {
+  .app-page__inner {
+    padding-inline: 14px;
+  }
+
+  .app-primary-button,
+  .app-secondary-button {
+    width: 100%;
+  }
+}

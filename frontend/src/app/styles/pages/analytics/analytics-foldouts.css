@@ -1,0 +1,46 @@
+/* Analytics Fina hint card. Responsive layout rules live in shell/layout/charts. */
+.analytics-v2-fina {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+
+.analytics-v2-fina__avatar {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(103, 232, 249, 0.95), rgba(196, 181, 253, 0.92));
+  box-shadow: 0 14px 34px rgba(103, 232, 249, 0.18);
+}
+
+.analytics-v2-fina__avatar span {
+  position: absolute;
+  top: 18px;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #07111f;
+}
+
+.analytics-v2-fina__avatar span:first-child { left: 14px; }
+.analytics-v2-fina__avatar span:last-child { right: 14px; }
+
+.analytics-v2-fina b {
+  display: block;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 950;
+  letter-spacing: -0.02em;
+}
+
+.analytics-v2-fina p {
+  margin: 4px 0 0;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.35;
+}

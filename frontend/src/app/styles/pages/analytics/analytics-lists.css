@@ -1,0 +1,193 @@
+/* Analytics category legends. Source of truth for category rows. */
+.analytics-v2-category-list {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  width: 100%;
+}
+
+.analytics-v2-category-list--sheet {
+  gap: 12px;
+}
+
+.analytics-v2-category-row {
+  display: grid;
+  grid-template-columns: 12px minmax(0, 1fr);
+  align-items: start;
+  gap: 8px 12px;
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+  color: #fff;
+  padding: 7px 0;
+  text-align: left;
+  font: inherit;
+  cursor: default;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.analytics-v2-category-row:active {
+  transform: none;
+  background: transparent;
+}
+
+.analytics-v2-category-row__dot {
+  display: block;
+  width: 9px;
+  height: 9px;
+  margin-top: 5px;
+  border-radius: 999px;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.035);
+}
+
+.analytics-v2-category-row__icon {
+  display: none;
+}
+
+.analytics-v2-category-row__text {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.analytics-v2-category-row__text b {
+  min-width: 0;
+  max-width: 100%;
+  overflow: visible;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 13.5px;
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-overflow: clip;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+.analytics-v2-category-row__text small {
+  display: none;
+  color: rgba(255, 255, 255, 0.46);
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.analytics-v2-category-row__values {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 12px;
+  align-items: baseline;
+  justify-content: flex-start;
+  min-width: 0;
+}
+
+.analytics-v2-category-row__amount,
+.analytics-v2-category-row__percent {
+  display: block;
+  min-width: 0;
+  overflow: visible;
+  font-size: 13px;
+  font-weight: 920;
+  line-height: 1.1;
+  text-align: left;
+  text-overflow: clip;
+  white-space: normal;
+}
+
+.analytics-v2-category-row__amount {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.analytics-v2-category-row__percent {
+  color: rgba(110, 231, 183, 0.95);
+}
+
+.analytics-v2-category-list--sheet .analytics-v2-category-row {
+  min-height: 54px;
+  padding: 9px 0;
+}
+
+.analytics-v2-category-list--sheet .analytics-v2-category-row__text small {
+  display: block;
+}
+
+.analytics-v2-category-more {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.055);
+  color: rgba(236, 254, 255, 0.9);
+  padding: 0 12px;
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 160ms ease, background 160ms ease, border-color 160ms ease;
+}
+
+.analytics-v2-category-more:active {
+  transform: scale(0.985);
+  background: rgba(255, 255, 255, 0.085);
+  border-color: rgba(103, 232, 249, 0.22);
+}
+
+.analytics-v2-category-more span {
+  overflow: hidden;
+  font-size: 12px;
+  font-weight: 900;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.analytics-v2-category-more strong {
+  display: grid;
+  place-items: center;
+  min-width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: rgba(103, 232, 249, 0.15);
+  color: #ecfeff;
+  font-size: 11px;
+  font-weight: 950;
+}
+
+.analytics-v2-empty {
+  display: grid;
+  place-items: center;
+  min-height: 96px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.045);
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+}
+
+@media (min-width: 760px) {
+  .analytics-v2-category-row {
+    grid-template-columns: 12px minmax(0, 1fr) auto;
+    align-items: center;
+  }
+
+  .analytics-v2-category-row__values {
+    grid-column: auto;
+    justify-content: end;
+    min-width: max-content;
+  }
+
+  .analytics-v2-category-row__amount,
+  .analytics-v2-category-row__percent {
+    text-align: right;
+    white-space: nowrap;
+  }
+}

@@ -1,0 +1,5 @@
+/* Accounts page manifest. Page-specific styles only. */
+@import "./accounts/accounts-shell.css";
+@import "./accounts/accounts-summary.css";
+@import "./accounts/accounts-actions.css";
+@import "./accounts/accounts-cards.css";

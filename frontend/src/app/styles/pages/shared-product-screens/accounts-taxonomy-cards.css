@@ -1,0 +1,37 @@
+/* Taxonomy summary cards. Account cards are owned by pages/accounts/accounts.css. */
+.app-taxonomy-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 10px;
+}
+.app-taxonomy-summary-card {
+  min-width: 0;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,.08);
+  background: rgba(255,255,255,.045);
+  padding: 12px;
+}
+.app-taxonomy-summary-card b {
+  display: block;
+  color: rgba(255,255,255,.88);
+  font-size: 13px;
+  line-height: 1.2;
+}
+.app-taxonomy-summary-card span {
+  display: block;
+  margin-top: 5px;
+  color: rgba(255,255,255,.44);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.main-menu-dots55 {
+  bottom: calc(env(safe-area-inset-bottom) + 12px) !important;
+  z-index: 62 !important;
+}
+
+@media (max-width: 390px) {
+  .app-operations-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .app-goals-summary,
+  .app-analytics-summary { grid-template-columns: 1fr 1fr; }
+}

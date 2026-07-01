@@ -1,0 +1,46 @@
+/* Shared lightweight interaction affordances. Keep page-specific motion in page files. */
+@media (hover: hover) {
+  .app-primary-button,
+  .app-secondary-button,
+  .app-icon-button,
+  .app-action-card,
+  .app-bottom-nav__item,
+  .app-topbar__action,
+  .timeline-event-card,
+  .pending-action-card__edit-toggle {
+    cursor: pointer;
+  }
+}
+
+.app-primary-button,
+.app-secondary-button,
+.app-icon-button,
+.app-action-card,
+.app-bottom-nav__item,
+.app-topbar__action {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.app-primary-button:active,
+.app-secondary-button:active,
+.app-icon-button:active,
+.app-action-card:active,
+.app-bottom-nav__item:active,
+.app-topbar__action:active {
+  transform: scale(.985);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-primary-button,
+  .app-secondary-button,
+  .app-icon-button,
+  .app-action-card,
+  .app-bottom-nav__item,
+  .app-topbar__action,
+  .timeline-event-card,
+  .pending-action-card__edit-toggle {
+    transition: none !important;
+    animation: none !important;
+  }
+}

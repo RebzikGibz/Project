@@ -1,0 +1,60 @@
+
+
+.home-ia-card {
+  display: grid;
+  min-height: 84px;
+  align-content: start;
+  gap: 6px;
+  text-align: left;
+}
+
+.home-ia-card span,
+.home-ia-card small {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.home-ia-card span {
+  color: rgba(255, 255, 255, .92);
+  font-size: 14px;
+  font-weight: 760;
+}
+
+.home-ia-card small {
+  color: rgba(255, 255, 255, .46);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+@media (max-width: 390px) {
+  .home-ia-grid { grid-template-columns: 1fr; }
+}
+
+.app-home-category-modal__journal {
+  width: 100%;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+/* Pack 174: dashboard launch polish. */
+.home-ia-grid {
+  overflow: hidden;
+}
+
+.home-ia-card {
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at top right, rgba(129,239,208,.09), transparent 48%),
+    rgba(255,255,255,.052);
+}
+
+.app-home-load-state {
+  display: grid;
+  gap: 12px;
+}
+
+.app-home-load-state button {
+  justify-self: start;
+}

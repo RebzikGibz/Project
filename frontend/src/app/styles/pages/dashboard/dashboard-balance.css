@@ -1,0 +1,270 @@
+/* Pack 146: dashboard balance density and long amount safety. */
+.app-home-balance-card {
+  padding: clamp(16px, 4.4vw, 22px) !important;
+}
+
+.app-home-balance-card__top {
+  gap: 12px !important;
+}
+
+.app-home-balance-card__amount {
+  max-width: 100%;
+  font-size: clamp(34px, 9.3vw, 56px) !important;
+  line-height: .94 !important;
+  letter-spacing: -.065em !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-home-balance-card__amount[data-scale="medium"] {
+  font-size: clamp(30px, 8.1vw, 48px) !important;
+  letter-spacing: -.058em !important;
+}
+
+.app-home-balance-card__amount[data-scale="compact"] {
+  font-size: clamp(25px, 6.9vw, 40px) !important;
+  letter-spacing: -.045em !important;
+}
+
+.app-home-balance-card__nav {
+  min-width: 92px !important;
+  height: 40px !important;
+  grid-template-columns: 28px minmax(0, 1fr) 28px !important;
+}
+
+.app-home-balance-card__rate {
+  max-width: 100%;
+  font-size: 12px !important;
+}
+
+.app-home-balance-card__metrics {
+  margin-top: 13px !important;
+  gap: 7px !important;
+}
+
+.app-home-balance-card__metrics .app-home-metric {
+  min-height: 52px !important;
+  border-radius: 18px;
+  background: rgba(255,255,255,.035);
+  padding: 8px;
+}
+
+.app-home-metric span {
+  font-size: 10px !important;
+  letter-spacing: .02em;
+}
+
+.app-home-metric b {
+  font-size: clamp(11px, 3.2vw, 13px) !important;
+  line-height: 1.1 !important;
+}
+
+@media (max-width: 390px) {
+  .app-home-balance-card__top {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .app-home-balance-card__nav {
+    width: fit-content;
+  }
+
+  .app-home-balance-card__amount {
+    font-size: clamp(31px, 10vw, 46px) !important;
+  }
+
+  .app-home-balance-card__amount[data-scale="medium"] {
+    font-size: clamp(27px, 8.4vw, 38px) !important;
+  }
+
+  .app-home-balance-card__amount[data-scale="compact"] {
+    font-size: clamp(23px, 7.2vw, 32px) !important;
+  }
+}
+
+@media (max-width: 350px) {
+  .app-home-balance-card__metrics {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Pack 184: balance lives inside the cashflow card. */
+.app-home-balance-card--embedded {
+  display: grid;
+  gap: 12px;
+  padding: 16px 12px 14px;
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(129,239,208,.10), transparent 44%),
+    rgba(255,255,255,.035);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.045);
+}
+
+.app-home-balance-card__center {
+  display: grid;
+  justify-items: center;
+  gap: 5px;
+  text-align: center;
+}
+
+.app-home-balance-card__center .app-eyebrow {
+  justify-self: center;
+}
+
+.app-home-balance-card__center p,
+.app-home-balance-card__center span {
+  margin: 0;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-home-balance-card__center p {
+  color: rgba(255,255,255,.82);
+  font-size: 13px;
+  font-weight: 780;
+}
+
+.app-home-balance-card__center span {
+  color: rgba(255,255,255,.46);
+  font-size: 11px;
+  font-weight: 620;
+}
+
+.app-home-balance-card--embedded .app-home-balance-card__amount {
+  width: 100%;
+  text-align: center;
+}
+
+.app-home-balance-card--embedded .app-home-balance-card__rate {
+  justify-self: center;
+  max-width: 100%;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.045);
+  color: rgba(255,255,255,.54);
+  text-align: center;
+}
+
+.app-home-balance-card__footer--center {
+  display: grid;
+  grid-template-columns: 34px minmax(0, auto) 34px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.app-home-balance-card__step {
+  width: 34px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 999px;
+  background: rgba(255,255,255,.04);
+  color: rgba(255,255,255,.70);
+  font-size: 19px;
+  line-height: 1;
+}
+
+.app-home-balance-card__step:active {
+  transform: scale(.96);
+}
+
+
+/* Pack 186: compact balance root stabilization. */
+.app-home-balance-card--embedded {
+  display: grid;
+  gap: 10px;
+  padding: 12px 12px 10px !important;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.app-home-balance-card__summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-home-balance-card__center {
+  justify-items: start;
+  gap: 3px;
+  text-align: left;
+}
+
+.app-home-balance-card__center .app-eyebrow {
+  justify-self: start;
+  margin-bottom: 1px;
+}
+
+.app-home-balance-card--embedded .app-home-balance-card__amount {
+  width: auto;
+  max-width: 100%;
+  text-align: left;
+  font-size: clamp(34px, 9vw, 48px) !important;
+}
+
+.app-home-balance-card__center p {
+  font-size: 13px;
+  line-height: 1.15;
+}
+
+.app-home-balance-card__center span {
+  font-size: 11px;
+  line-height: 1.15;
+}
+
+.app-home-balance-card--embedded .app-home-balance-card__rate {
+  justify-self: end;
+  align-self: center;
+  max-width: 88px;
+  padding: 7px 10px;
+  border: 1px solid rgba(110, 231, 183, .16);
+  border-radius: 999px;
+  background: rgba(110, 231, 183, .07);
+  color: rgba(215, 255, 239, .74);
+  font-size: 12px !important;
+  font-weight: 760;
+  line-height: 1.1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.app-home-balance-card__footer--center {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 12px;
+  margin-top: 0;
+}
+
+.app-home-balance-card__footer--center .app-home-balance-card__dots {
+  justify-content: flex-start;
+}
+
+.app-home-balance-card__step {
+  display: none !important;
+}
+
+@media (max-width: 390px) {
+  .app-home-balance-card__summary {
+    grid-template-columns: minmax(0, 1fr) auto !important;
+  }
+
+  .app-home-balance-card--embedded .app-home-balance-card__amount {
+    font-size: clamp(31px, 9vw, 42px) !important;
+  }
+
+  .app-home-balance-card--embedded .app-home-balance-card__rate {
+    max-width: 78px;
+    padding-inline: 8px;
+    font-size: 11px !important;
+  }
+}

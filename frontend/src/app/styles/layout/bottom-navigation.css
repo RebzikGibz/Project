@@ -1,0 +1,194 @@
+.app-bottom-navigation {
+  position: fixed;
+  right: 12px;
+  bottom: calc(8px + env(safe-area-inset-bottom));
+  left: 12px;
+  z-index: 58;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 10px;
+  max-width: 620px;
+  margin: 0 auto;
+  pointer-events: auto;
+}
+
+.app-bottom-navigation__cluster {
+  min-width: 0;
+  border: 1px solid rgba(255, 255, 255, .10);
+  background: linear-gradient(180deg, rgba(23, 27, 34, .90), rgba(8, 11, 17, .88));
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .42), inset 0 1px 0 rgba(255, 255, 255, .07);
+  -webkit-backdrop-filter: blur(18px) saturate(125%);
+  backdrop-filter: blur(18px) saturate(125%);
+}
+
+.app-bottom-navigation__cluster--main {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 3px;
+  padding: 6px;
+  border-radius: 28px;
+}
+
+.app-bottom-navigation__cluster--profile {
+  flex: 0 0 66px;
+  display: grid;
+  place-items: stretch;
+  padding: 6px;
+  border-radius: 999px;
+}
+
+.app-bottom-navigation__item {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  min-height: 54px;
+  place-items: center;
+  gap: 3px;
+  border-radius: 22px;
+  color: rgba(255, 255, 255, .48);
+  font-size: 10px;
+  font-weight: 760;
+  letter-spacing: -.03em;
+  transition: transform .18s ease, color .18s ease, background .18s ease, box-shadow .18s ease;
+}
+
+.app-bottom-navigation__item[data-profile="true"] {
+  min-height: 54px;
+  border-radius: 999px;
+}
+
+.app-bottom-navigation__item::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  z-index: -1;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgba(65, 132, 255, .18), rgba(110, 231, 183, .11));
+  opacity: 0;
+  transform: scale(.92);
+  transition: opacity .18s ease, transform .18s ease;
+}
+
+.app-bottom-navigation__item[data-active="true"] {
+  color: rgba(233, 244, 255, .98);
+  transform: translateY(-2px);
+}
+
+.app-bottom-navigation__item[data-active="true"]::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.app-bottom-navigation__icon {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  color: currentColor;
+}
+
+.app-bottom-navigation__icon svg {
+  display: block;
+  width: 21px;
+  height: 21px;
+  fill: currentColor;
+}
+
+.app-bottom-navigation__label {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-bottom-navigation__profile-button {
+  display: grid;
+  place-items: center;
+}
+
+.app-bottom-navigation__avatar {
+  position: relative;
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 50% 22%, rgba(110, 231, 183, .20), transparent 44%),
+    rgba(255, 255, 255, .07);
+  color: rgba(255, 255, 255, .86);
+  font-size: 16px;
+  font-weight: 780;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06);
+}
+
+.app-bottom-navigation__avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.app-bottom-navigation__avatar span {
+  line-height: 1;
+}
+
+.app-bottom-navigation__item[data-active="true"] .app-bottom-navigation__avatar {
+  border-color: rgba(110, 231, 183, .35);
+  box-shadow: 0 0 0 4px rgba(110, 231, 183, .08), inset 0 1px 0 rgba(255, 255, 255, .08);
+}
+
+body:has(.app-modal-backdrop) .app-bottom-navigation,
+body:has(.app-bottom-sheet) .app-bottom-navigation,
+body:has(.drawer-backdrop) .app-bottom-navigation,
+body.ai-modal-open .app-bottom-navigation,
+body.ai-any-modal-open .app-bottom-navigation {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px);
+}
+
+
+@media (min-width: 760px) {
+  .app-bottom-navigation {
+    left: 50%;
+    right: auto;
+    width: min(620px, calc(100vw - 32px));
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 370px) {
+  .app-bottom-navigation {
+    right: 8px;
+    left: 8px;
+    gap: 7px;
+  }
+
+  .app-bottom-navigation__cluster--profile {
+    flex-basis: 60px;
+  }
+
+  .app-bottom-navigation__item {
+    min-height: 50px;
+    font-size: 9px;
+  }
+
+  .app-bottom-navigation__avatar {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-bottom-navigation__item,
+  .app-bottom-navigation__item::before,
+  .app-bottom-navigation__avatar {
+    transition: none;
+  }
+}

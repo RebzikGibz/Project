@@ -1,0 +1,59 @@
+/* Modal sheet drag, swipe and viewport safety. */
+.app-modal-backdrop {
+  touch-action: none;
+}
+
+.app-modal-sheet {
+  max-height: calc(100dvh - max(12px, env(safe-area-inset-top)));
+  transform: translateY(var(--app-modal-drag-y, 0px));
+}
+
+.app-modal-body {
+  overscroll-behavior: contain;
+  padding-bottom: max(16px, env(safe-area-inset-bottom));
+}
+
+.app-modal-footer {
+  padding-bottom: calc(14px + env(safe-area-inset-bottom));
+}
+
+.app-transaction-edit-sheet {
+  max-height: calc(100dvh - max(12px, env(safe-area-inset-top)));
+}
+
+@media (max-width: 560px) {
+  .app-modal-sheet,
+  .app-settings-modal,
+  .app-transaction-edit-sheet {
+    max-height: calc(100dvh - 10px);
+  }
+}
+
+/* Sheet-wide swipe down without blocking modal body scroll. */
+.app-modal-backdrop {
+  touch-action: auto;
+}
+
+.app-modal-sheet {
+  max-height: calc(100dvh - max(10px, env(safe-area-inset-top)));
+  touch-action: pan-y;
+}
+
+.app-modal-handle {
+  touch-action: none;
+}
+
+.app-modal-body {
+  min-height: 0;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+
+@media (max-width: 560px) {
+  .app-modal-sheet,
+  .app-settings-modal,
+  .app-transaction-edit-sheet {
+    max-height: calc(100dvh - max(8px, env(safe-area-inset-top)));
+  }
+}

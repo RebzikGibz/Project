@@ -1,0 +1,29 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# local databases and generated sqlite files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+backend/prisma/dev.db*
+backend/prisma/prisma/dev.db*
+
+# local build/test artifacts
+desktop.ini
+*.tsbuildinfo
+.DS_Store
+.vscode/
+.tmp.drivedownload/
+.tmp.driveupload/
+
+# generated reports and build output
+backend/reports/
+frontend/reports/
+frontend/dist/
+backend/uploads/
